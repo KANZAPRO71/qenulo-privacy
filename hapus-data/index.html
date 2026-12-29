@@ -3,110 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hapus Data - Qenulo AI / Data Deletion</title>
+<title>Penghapusan Data / Data Deletion — Check Tax AI: Coretax SPT OSS (Cek Pajak AI / Jambar AI) by Devi Core</title>
 <style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; line-height: 1.6; color: #1d1b2e; }
-  h1 { font-size: 1.6rem; margin-bottom: 0; }
-  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
-  .meta { color: #555; font-size: .95rem; }
-  .todo { background: #fff3cd; padding: 0 4px; }
-  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
-  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 780px; margin: 0 auto; padding: 24px 18px 64px; line-height: 1.65; color: #1d1b2e; }
+  h1 { font-size: 1.55rem; margin-bottom: 0.35rem; }
+  h2 { font-size: 1.18rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  .meta { color: #444; font-size: .95rem; background: #f6f4fc; border: 1px solid #e3dff5; border-radius: 10px; padding: 12px 14px; }
+  .note { background: #fff8e6; border: 1px solid #f0d78c; border-radius: 8px; padding: 10px 14px; font-size: .94rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .94rem; margin-top: 8px; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
   th { background: #f4f2fb; }
-  nav a { margin-right: 12px; }
-  hr { margin: 3rem 0; }
+  nav { margin: 14px 0 18px; }
+  nav a { margin-right: 14px; font-weight: 600; color: #2b4acb; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  hr { margin: 3rem 0; border: 0; border-top: 1px solid #ddd; }
 </style>
 </head>
 <body>
-<h1>Penghapusan Data - Qenulo AI</h1>
-<p class="meta">Aplikasi: <strong>Qenulo AI</strong> (Android, ID paket <code>ai.qenulo.study</code>)<br>
-Pengembang: <strong>Devi Core</strong><br>
-Terakhir diperbarui: <strong>10 Oktober 2026</strong></p>
-<nav><a href="#id">Bahasa Indonesia</a><a href="#en">English</a><a href="../">Kebijakan Privasi / Privacy Policy</a></nav>
 
-<section id="id">
-<h2>1. Di mana data Anda disimpan</h2>
-<p>Qenulo AI <strong>tidak memiliki akun pengguna dan tidak memiliki server sendiri</strong>. Semua data aplikasi disimpan hanya di perangkat Anda:</p>
+<h1>Penghapusan Data / Data Deletion — Check Tax AI: Coretax SPT OSS (Cek Pajak AI)</h1>
+<div class="meta">
+  <strong>Nama Aplikasi / App Name:</strong> <strong>Cek Pajak AI: Coretax SPT OSS</strong> / <strong>Check Tax AI: Coretax SPT OSS</strong> (merek dalam aplikasi: <strong>Jambar AI</strong>)<br>
+  <strong>ID Paket Android / Package ID:</strong> <code>ai.qenulo.study</code><br>
+  <strong>Pengembang / Developer:</strong> <strong>Devi Core</strong><br>
+  <strong>Kontak Resmi / Support Email:</strong> <a href="mailto:kanzapro6@gmail.com">kanzapro6@gmail.com</a><br>
+  <strong>Terakhir diperbarui / Last updated:</strong> <strong>30 Desember 2026 / December 30, 2026</strong>
+</div>
+
+<nav>
+  <a href="#id">Bahasa Indonesia</a>
+  <a href="#en">English</a>
+  <a href="../">Kebijakan Privasi / Privacy Policy</a>
+</nav>
+
+<section id="id" lang="id">
+<h2>1. Ringkasan Penyimpanan Data</h2>
+<p><strong>Cek Pajak AI: Coretax SPT OSS</strong> (<strong>Jambar AI</strong>), dikembangkan oleh <strong>Devi Core</strong>, dirancang dengan arsitektur <strong>local-first</strong> dan <strong>tidak memiliki akun pengguna maupun server pengembang sendiri</strong> untuk menyimpan data pribadi, identitas, atau dokumen pajak Anda. Seluruh data di <em>Personal Data Vault</em> disimpan secara terenkripsi (AES-256-GCM) hanya di perangkat Android Anda:</p>
 <ul>
-  <li>riwayat soal dan hasil penyelesaian;</li>
-  <li>kemajuan belajar, kartu belajar (flashcard), dan lencana;</li>
-  <li>pengaturan (bahasa, jenjang, mode belajar, tema, pengingat);</li>
-  <li>kunci API Gemini Anda, di penyimpanan aman sistem (Android Keystore).</li>
+  <li>profil identitas &amp; usaha (misalnya NIK/NPWP, alamat, KBLI, NIB, catatan omzet bulanan Lampiran L-3B, dan draf Paket Notaris);</li>
+  <li>arsip nomor bukti resmi (BPE, NTTE, Kode Billing 15 digit, NIB, SK AHU) dan hasil pindai OCR lokal;</li>
+  <li>pengaturan aplikasi (tema, bahasa, pengingat jatuh tempo lokal, kunci Biometrik/PIN, dan kunci API pribadi jika Anda memasukkannya).</li>
 </ul>
-<p>Karena itu, Anda dapat menghapus semua data sendiri langsung di perangkat, tanpa perlu mengirim permintaan kepada kami.</p>
+<p>Aplikasi juga memakai <strong>Firebase Analytics</strong> dan <strong>Firebase Realtime Database</strong> secara terbatas untuk analitik penggunaan agregat dan penghitung instalasi unik anonim (ID instalasi acak tanpa nama, email, atau NIK).</p>
 
-<h2>2. Langkah menghapus data</h2>
+<h2>2. Cara Menghapus Data Anda Secara Langsung (Di Dalam Aplikasi)</h2>
 <ol>
-  <li><strong>Hapus kunci API Gemini</strong> di aplikasi: buka tab <em>Profil</em> &rarr; <em>Buka pengaturan</em> &rarr; bagian <em>Kunci Gemini</em> &rarr; ketuk <em>Hapus kunci API</em> &rarr; konfirmasi <em>Hapus</em>. Kunci langsung dihapus dari penyimpanan aman perangkat.</li>
-  <li><strong>(Opsional) Hapus riwayat soal</strong> di aplikasi: buka layar <em>Riwayat soal</em> &rarr; ketuk <em>Hapus riwayat</em>.</li>
-  <li><strong>Hapus semua data aplikasi</strong>: buka <em>Pengaturan Android</em> &rarr; <em>Aplikasi</em> &rarr; <em>Qenulo AI</em> &rarr; <em>Penyimpanan</em> &rarr; <em>Hapus data</em> (nama menu bisa sedikit berbeda tergantung merek ponsel). Ini menghapus riwayat, kemajuan, pengaturan, dan kunci API.</li>
-  <li><strong>Copot pemasangan</strong> Qenulo AI. Mencopot aplikasi juga menghapus semua data aplikasi di perangkat.</li>
+  <li><strong>Hapus seluruh Personal Data Vault secara permanen:</strong> buka aplikasi <em>Cek Pajak AI: Coretax SPT OSS</em> (<em>Jambar AI</em>) &rarr; ketuk ikon <em>Pengaturan</em> (kanan atas) &rarr; bagian <em>Privasi &amp; Data</em> &rarr; ketuk <strong>Hapus Vault Permanen</strong> &rarr; konfirmasi penghapusan. Seluruh data profil, catatan omzet L-3B, kode billing, arsip bukti, dan draf Notaris langsung terhapus dari perangkat.</li>
+  <li><strong>Hapus kunci API pribadi (BYOK):</strong> buka <em>Pengaturan</em> &rarr; bagian <em>Kunci API Pribadi</em> &rarr; kosongkan/hapus kunci lalu simpan. Anda juga dapat mencabut kunci tersebut kapan saja di <a href="https://aistudio.google.com/apikey">Google AI Studio</a>.</li>
+  <li><strong>Hapus semua data &amp; cache aplikasi Android:</strong> buka <em>Pengaturan Android</em> &rarr; <em>Aplikasi</em> &rarr; <em>Jambar AI</em> / <em>Cek Pajak AI: Coretax SPT OSS</em> &rarr; <em>Penyimpanan</em> &rarr; <em>Hapus data</em>, atau copot pemasangan aplikasi.</li>
 </ol>
-<p>Jika Anda pernah membuat file cadangan (ekspor backup) atau membagikan teks dari aplikasi, file/teks tersebut berada di lokasi yang Anda pilih sendiri dan perlu Anda hapus di sana.</p>
+<p>Jika Anda sebelumnya mengekspor file cadangan terenkripsi (<code>.jambar</code>) atau file PDF (Rekap Bukti / Paket Notaris), file tersebut tersimpan di folder perangkat atau aplikasi berbagi yang Anda pilih sendiri dan dapat Anda hapus secara langsung dari pengelola file Anda.</p>
 
-<h2>3. Data yang dihapus dan disimpan</h2>
+<h2>3. Cara Mengajukan Permintaan Penghapusan Data ke Pengembang (Devi Core)</h2>
+<p>Meskipun Devi Core tidak menyimpan profil pribadi atau dokumen pajak Anda di server pengembang, Anda tetap dapat mengajukan permintaan penghapusan catatan instalasi anonim atau data dukungan terkait perangkat Anda:</p>
+<ol>
+  <li>Kirim email ke <a href="mailto:kanzapro6@gmail.com"><strong>kanzapro6@gmail.com</strong></a> dengan subjek: <code>Permintaan Hapus Data - Cek Pajak AI (ai.qenulo.study)</code>.</li>
+  <li>Cantumkan informasi yang relevan (misalnya jenis data yang ingin dihapus dan tanggal perkiraan penggunaan/instalasi).</li>
+  <li>Tim <strong>Devi Core</strong> akan memverifikasi dan memproses penghapusan data dalam waktu maksimal <strong>7 hari kerja</strong>, serta mengirimkan konfirmasi melalui email.</li>
+</ol>
+
+<h2>4. Jenis Data yang Dihapus, Disimpan &amp; Masa Retensi</h2>
 <table>
-  <tr><th>Data</th><th>Lokasi</th><th>Status setelah langkah di atas</th></tr>
-  <tr><td>Riwayat, kemajuan, flashcard, lencana, pengaturan</td><td>Perangkat Anda</td><td>Dihapus seluruhnya</td></tr>
-  <tr><td>Kunci API Gemini</td><td>Penyimpanan aman perangkat</td><td>Dihapus seluruhnya</td></tr>
-  <tr><td>Data di server Qenulo / Devi Core</td><td>Tidak ada</td><td>Tidak ada data yang disimpan, jadi tidak ada yang perlu dihapus</td></tr>
-  <tr><td>Foto, PDF, teks, dan audio yang pernah dikirim ke Google Gemini</td><td>Google</td><td>Diatur oleh ketentuan Google (lihat bagian 4)</td></tr>
+  <tr>
+    <th>Jenis Data</th>
+    <th>Lokasi Penyimpanan</th>
+    <th>Status Penghapusan &amp; Masa Retensi</th>
+  </tr>
+  <tr>
+    <td>Personal Data Vault (profil, NIK/NPWP, omzet L-3B, billing, arsip bukti, draf Notaris)</td>
+    <td>Lokal di perangkat Anda (terenkripsi AES-256-GCM)</td>
+    <td><strong>Dihapus permanen seketika</strong> saat Anda memilih <em>Hapus Vault Permanen</em>, <em>Hapus data</em> Android, atau mencopot aplikasi. Retensi di server Devi Core: <strong>0 hari</strong> (tidak pernah disimpan).</td>
+  </tr>
+  <tr>
+    <td>Kunci API pribadi (BYOK) &amp; pengaturan aplikasi</td>
+    <td>Lokal di perangkat Anda</td>
+    <td><strong>Dihapus permanen seketika</strong> dari menu Pengaturan atau saat menghapus data / mencopot aplikasi.</td>
+  </tr>
+  <tr>
+    <td>Pengenal instalasi anonim &amp; analitik dasar (Firebase Analytics / RTDB)</td>
+    <td>Google Firebase (anonim, tanpa identitas pribadi)</td>
+    <td>Tidak terkait dengan nama, email, atau akun. Data analitik agregat mengikuti masa retensi standar Firebase (maksimal 14 bulan) dan dapat diminta penghapusannya melalui email ke <a href="mailto:kanzapro6@gmail.com">kanzapro6@gmail.com</a>.</td>
+  </tr>
+  <tr>
+    <td>Teks pertanyaan &amp; audio suara yang dikirim ke Google Gemini API saat sesi AI aktif</td>
+    <td>Google (pihak ketiga)</td>
+    <td>Devi Core tidak menyimpan riwayat percakapan di server sendiri. Retensi &amp; penghapusan di sisi Google tunduk pada <a href="https://ai.google.dev/gemini-api/terms">Ketentuan Layanan Gemini API</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</td>
+  </tr>
+  <tr>
+    <td>Kredensial portal pemerintah (sandi Coretax/OSS/AHU, OTP, Passphrase)</td>
+    <td>Tidak pernah disimpan oleh aplikasi</td>
+    <td>Dimasukkan langsung oleh pengguna di situs resmi pemerintah melalui fitur Jeda Aman; <strong>tidak pernah dibaca atau disimpan</strong> oleh Jambar AI / Devi Core.</td>
+  </tr>
 </table>
 
-<h2>4. Data yang diproses oleh Google Gemini</h2>
-<p>Saat Anda memakai fitur AI, foto, PDF, teks soal, dan audio suara dikirim langsung dari perangkat ke Google Gemini API dengan kunci API Anda sendiri. Qenulo / Devi Core <strong>tidak menyimpan</strong> data ini dan <strong>tidak dapat menghapusnya</strong> atas nama Anda. Penyimpanan dan penghapusannya diatur oleh Google:</p>
-<ul>
-  <li><a href="https://ai.google.dev/gemini-api/terms">Ketentuan Layanan Gemini API</a></li>
-  <li><a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a></li>
-</ul>
-<p>Anda dapat mengelola atau mencabut kunci API di <a href="https://aistudio.google.com/apikey">Google AI Studio</a> (menghapus kunci membuatnya tidak dapat dipakai lagi), dan mengelola data akun Google Anda di <a href="https://myaccount.google.com/">Akun Google</a>.</p>
+<div class="note">
+  <strong>Disclaimer Non-Afiliasi:</strong> <em>Cek Pajak AI: Coretax SPT OSS</em> (<em>Jambar AI</em>) dikembangkan oleh <strong>Devi Core</strong> sebagai asisten independen dan bukan aplikasi resmi pemerintah (DJP, BKPM/OSS, maupun Ditjen AHU Kemenkum).
+</div>
 
-<h2>5. Masa retensi</h2>
-<p>Devi Core tidak menyimpan data pengguna Qenulo AI di server mana pun, sehingga <strong>tidak ada masa retensi tambahan</strong> di sisi Qenulo. Data di perangkat hilang segera setelah Anda menghapus data aplikasi atau mencopotnya.</p>
-
-<h2>6. Kontak</h2>
-<p>Email: <a href="mailto:rhemaaisupport@gmail.com">rhemaaisupport@gmail.com</a><br>
-Anda juga dapat menghubungi kami melalui <a href="https://github.com/KANZAPRO71/qenulo-privacy/issues">GitHub Issues</a>.</p>
+<h2>5. Kontak Pengembang</h2>
+<p><strong>Pengembang:</strong> Devi Core<br>
+<strong>Aplikasi:</strong> Cek Pajak AI: Coretax SPT OSS / Check Tax AI: Coretax SPT OSS (Jambar AI, <code>ai.qenulo.study</code>)<br>
+<strong>Email:</strong> <a href="mailto:kanzapro6@gmail.com">kanzapro6@gmail.com</a><br>
+<strong>Kebijakan Privasi:</strong> <a href="https://kanzapro71.github.io/qenulo-privacy/">https://kanzapro71.github.io/qenulo-privacy/</a></p>
 </section>
 
 <hr>
 
 <section id="en" lang="en">
-<h1>Data Deletion - Qenulo AI</h1>
-<p class="meta">App: <strong>Qenulo AI</strong> (Android, package <code>ai.qenulo.study</code>)<br>
-Developer: <strong>Devi Core</strong><br>
-Last updated: <strong>10 October 2026</strong></p>
+<h1>Data Deletion — Check Tax AI: Coretax SPT OSS (Jambar AI)</h1>
+<p><strong>App Name:</strong> <strong>Check Tax AI: Coretax SPT OSS</strong> / <strong>Cek Pajak AI: Coretax SPT OSS</strong> (in-app brand: <strong>Jambar AI</strong>, package <code>ai.qenulo.study</code>)<br>
+<strong>Developer:</strong> <strong>Devi Core</strong><br>
+<strong>Last updated:</strong> <strong>December 30, 2026</strong></p>
 
-<h2>1. Where your data is stored</h2>
-<p>Qenulo AI has <strong>no user accounts and no servers of its own</strong>. All app data is stored only on your device: solve history and results; learning progress, flashcards and badges; settings (language, grade, study mode, theme, reminders); and your Gemini API key in the system's secure storage (Android Keystore). You can delete everything yourself on the device; no request to us is needed.</p>
+<h2>1. Where Your Data Is Stored</h2>
+<p><strong>Check Tax AI: Coretax SPT OSS</strong> (<strong>Jambar AI</strong>), developed by <strong>Devi Core</strong>, follows a <strong>local-first</strong> architecture and <strong>does not create user accounts or operate developer servers</strong> storing your personal profile, tax records, or scanned documents. All Personal Data Vault records (IDs, turnover logs, billing codes, receipt archives, Notary PDF drafts, and app settings) are stored encrypted (AES-256-GCM) strictly on your Android device. The app uses <strong>Firebase Analytics</strong> and <strong>Firebase Realtime Database</strong> solely for aggregate diagnostics and an anonymous unique-install counter (random non-personal install ID).</p>
 
-<h2>2. How to delete your data</h2>
+<h2>2. How to Delete Your Data Immediately (In-App &amp; On-Device)</h2>
 <ol>
-  <li><strong>Remove your Gemini API key</strong> in the app: <em>Profile</em> tab &rarr; <em>Open settings</em> &rarr; <em>Gemini key</em> section &rarr; tap <em>Remove API key</em> &rarr; confirm <em>Remove</em>. The key is deleted from the device's secure storage immediately.</li>
-  <li><strong>(Optional) Clear solve history</strong> in the app: open <em>Solve history</em> &rarr; tap <em>Clear history</em>.</li>
-  <li><strong>Clear all app data</strong>: Android <em>Settings</em> &rarr; <em>Apps</em> &rarr; <em>Qenulo AI</em> &rarr; <em>Storage</em> &rarr; <em>Clear data</em> (menu names vary slightly by phone brand). This removes history, progress, settings and the API key.</li>
-  <li><strong>Uninstall</strong> Qenulo AI. Uninstalling also removes all app data on the device.</li>
+  <li><strong>Wipe your Personal Data Vault in-app:</strong> Open <em>Check Tax AI: Coretax SPT OSS</em> (<em>Jambar AI</em>) &rarr; tap <em>Settings</em> &rarr; <em>Privacy &amp; Data</em> &rarr; tap <strong>Wipe Vault Permanently</strong> &rarr; confirm. All saved profiles, L-3B turnover records, billing codes, receipts, and Notary drafts are permanently erased from your device immediately.</li>
+  <li><strong>Remove your personal API key (BYOK):</strong> Open <em>Settings</em> &rarr; <em>Personal API Key</em> &rarr; clear/remove the key and save. You can also revoke keys at <a href="https://aistudio.google.com/apikey">Google AI Studio</a>.</li>
+  <li><strong>Clear all Android app data or uninstall:</strong> Go to Android <em>Settings</em> &rarr; <em>Apps</em> &rarr; <em>Jambar AI</em> / <em>Check Tax AI: Coretax SPT OSS</em> &rarr; <em>Storage</em> &rarr; <em>Clear data</em>, or uninstall the app.</li>
 </ol>
-<p>Backup files you exported or text you shared from the app are wherever you chose to save or send them; delete them there.</p>
+<p>Any encrypted backup files (<code>.jambar</code>) or exported PDF reports you saved externally remain in the folder or sharing app you selected and can be deleted directly from your file manager.</p>
 
-<h2>3. What is deleted and what is kept</h2>
+<h2>3. How to Request Data Deletion from the Developer (Devi Core)</h2>
+<p>Although Devi Core does not store your personal tax or identity records on developer servers, you may submit a deletion request regarding any anonymous install record or support correspondence:</p>
+<ol>
+  <li>Send an email to <a href="mailto:kanzapro6@gmail.com"><strong>kanzapro6@gmail.com</strong></a> with the subject: <code>Data Deletion Request - Check Tax AI (ai.qenulo.study)</code>.</li>
+  <li>Include relevant details (type of data to delete and approximate install/usage date).</li>
+  <li><strong>Devi Core</strong> will process and confirm deletion within <strong>7 business days</strong>.</li>
+</ol>
+
+<h2>4. Data Types Deleted, Retained &amp; Retention Period</h2>
 <table>
-  <tr><th>Data</th><th>Location</th><th>After the steps above</th></tr>
-  <tr><td>History, progress, flashcards, badges, settings</td><td>Your device</td><td>Fully deleted</td></tr>
-  <tr><td>Gemini API key</td><td>Device secure storage</td><td>Fully deleted</td></tr>
-  <tr><td>Data on Qenulo / Devi Core servers</td><td>None</td><td>Nothing is stored, so nothing to delete</td></tr>
-  <tr><td>Photos, PDFs, text and audio sent to Google Gemini</td><td>Google</td><td>Governed by Google's terms (see section 4)</td></tr>
+  <tr>
+    <th>Data Type</th>
+    <th>Storage Location</th>
+    <th>Deletion Status &amp; Retention Period</th>
+  </tr>
+  <tr>
+    <td>Personal Data Vault (profile, IDs, L-3B turnover logs, billing codes, receipts, Notary drafts)</td>
+    <td>On-device only (AES-256-GCM encrypted)</td>
+    <td><strong>Immediately and permanently deleted</strong> when you tap <em>Wipe Vault Permanently</em>, clear app storage, or uninstall the app. Developer server retention: <strong>0 days</strong> (never stored).</td>
+  </tr>
+  <tr>
+    <td>Personal API key (BYOK) &amp; app preferences</td>
+    <td>On-device only</td>
+    <td><strong>Immediately deleted</strong> in Settings, via Android Clear Data, or upon uninstall.</td>
+  </tr>
+  <tr>
+    <td>Anonymous install identifier &amp; aggregate usage metrics (Firebase Analytics / RTDB)</td>
+    <td>Google Firebase (anonymous, no name/email/NIK)</td>
+    <td>Not linked to personal identity. Aggregate analytics follow standard Firebase retention (up to 14 months) and may be requested for deletion via <a href="mailto:kanzapro6@gmail.com">kanzapro6@gmail.com</a>.</td>
+  </tr>
+  <tr>
+    <td>Text prompts &amp; live voice audio streamed to Google Gemini API during active AI sessions</td>
+    <td>Google (third-party AI processor)</td>
+    <td>Devi Core stores no conversation history on developer servers. Retention and deletion on Google's side are governed by the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</td>
+  </tr>
+  <tr>
+    <td>Government portal credentials (passwords, OTPs, DJP passphrases)</td>
+    <td>Never collected or stored</td>
+    <td>Entered solely by the user on official government portals during Safe Pause; <strong>never read or stored</strong> by Jambar AI / Devi Core.</td>
+  </tr>
 </table>
 
-<h2>4. Data processed by Google Gemini</h2>
-<p>When you use AI features, photos, PDFs, typed questions and voice audio are sent directly from your device to the Google Gemini API using your own API key. Qenulo / Devi Core <strong>does not store</strong> this data and <strong>cannot delete it</strong> on your behalf. Its retention and deletion are governed by Google's <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms of Service</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>. You can manage or delete your API key in <a href="https://aistudio.google.com/apikey">Google AI Studio</a> and manage your Google account data in <a href="https://myaccount.google.com/">Google Account</a>.</p>
-
-<h2>5. Retention period</h2>
-<p>Devi Core keeps no Qenulo AI user data on any server, so there is <strong>no additional retention period</strong> on the Qenulo side. On-device data is gone as soon as you clear the app data or uninstall the app.</p>
-
-<h2>6. Contact</h2>
-<p>Email: <a href="mailto:rhemaaisupport@gmail.com">rhemaaisupport@gmail.com</a><br>
-You can also reach us via <a href="https://github.com/KANZAPRO71/qenulo-privacy/issues">GitHub Issues</a>.</p>
+<h2>5. Developer Contact</h2>
+<p><strong>Developer:</strong> Devi Core<br>
+<strong>App:</strong> Check Tax AI: Coretax SPT OSS / Cek Pajak AI: Coretax SPT OSS (Jambar AI, <code>ai.qenulo.study</code>)<br>
+<strong>Email:</strong> <a href="mailto:kanzapro6@gmail.com">kanzapro6@gmail.com</a><br>
+<strong>Privacy Policy:</strong> <a href="https://kanzapro71.github.io/qenulo-privacy/">https://kanzapro71.github.io/qenulo-privacy/</a></p>
 </section>
+
 </body>
 </html>
